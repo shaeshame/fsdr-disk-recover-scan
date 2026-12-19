@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+# Disk images and scan output: they can hold private files
+*.img
+*.dd
+*.raw
+*.iso
+recup_dir*/
+photorec.*
+testdisk.log
+*.map
+
+*.deb
+/build/
+/dist/
